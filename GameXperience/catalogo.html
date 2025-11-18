@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo - GameXperience</title>
+  <link rel="stylesheet" href="css/catalogo.css">
+  <link rel="icon" href="img/logo.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- CABECERA (MISMA QUE INDEX) -->
+  <header>
+    <div class="logo">
+      <img src="img/logo.jpg" alt="Logo GameXperience">
+      <h1>GameXperience</h1>
+    </div>
+
+    <nav class="main-nav">
+      <a href="index.html#inicio">Inicio</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="index.html#buscador">Buscador</a>
+      <a href="login.html">Registro / Login</a>
+      <a href="#" id="cartBtn">Carrito 🛒</a>
+    </nav>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Buscar en catálogo...">
+      <button>🔍</button>
+    </div>
+  </header>
+
+
+  <!-- CONTENIDO -->
+  <main class="catalogo-container">
+
+    <!-- FILTROS IZQUIERDA -->
+    <aside class="filtros">
+
+      <h2>Filtros</h2>
+
+      <div class="filtro-box">
+        <label>
+          <input type="checkbox">
+          En stock
+        </label>
+      </div>
+
+      <div class="filtro-box">
+        <h3>Precio máximo</h3>
+
+        <div class="precio-info">
+          <span id="precioValor">50€</span>
+        </div>
+
+        <input type="range" id="precioRange" min="0" max="120" value="50" step="1">
+      </div>
+
+      <div class="filtro-box">
+        <h3>Plataforma</h3>
+        <select>
+          <option value="">Todas</option>
+          <option>PC</option>
+          <option>PlayStation</option>
+          <option>Xbox</option>
+          <option>Nintendo Switch</option>
+        </select>
+      </div>
+
+      <div class="filtro-box">
+        <h3>Género</h3>
+        <select>
+          <option value="">Todos</option>
+          <option>Shooter</option>
+          <option>RPG</option>
+          <option>Aventura</option>
+          <option>Deportes</option>
+        </select>
+      </div>
+
+      <div class="filtro-box">
+        <h3>Tipo de producto</h3>
+        <select>
+          <option value="">Todos</option>
+          <option>Videojuego</option>
+          <option>Accesorio</option>
+          <option>Ratón</option>
+          <option>Teclado</option>
+        </select>
+      </div>
+
+      <button class="btn-orange aplicar-btn">Aplicar filtros</button>
+
+    </aside>
+
+
+    <!-- RESULTADOS A LA DERECHA -->
+    <section class="resultados">
+
+      <h2>Productos disponibles</h2>
+
+      <div class="grid-productos">
+
+        <!-- Ejemplo 1 -->
+        <article class="producto">
+          <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1938090/header.jpg" alt="COD BO6">
+          <h3>Call of Duty Black Ops 6</h3>
+          <p class="precio">49,99€</p>
+          <button class="btn-orange">Añadir al carrito</button>
+        </article>
+
+        <!-- Ejemplo 2 -->
+        <article class="producto">
+          <img src="https://royalcdkeys.com/cdn/shop/files/Battlefield_6.webp" alt="Battlefield 6">
+          <h3>Battlefield 6</h3>
+          <p class="precio">39,99€</p>
+          <button class="btn-orange">Añadir al carrito</button>
+        </article>
+
+        <!-- Ejemplo 3 -->
+        <article class="producto">
+          <img src="https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/c_fill,w_1200/ncom/en_US/games/switch/s/super-mario-odyssey-switch/hero" alt="Mario Odyssey">
+          <h3>Super Mario Odyssey</h3>
+          <p class="precio">29,99€</p>
+          <button class="btn-orange">Añadir al carrito</button>
+        </article>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 GameXperience Store — Todos los derechos reservados.</p>
+    <p>Contacto: soporte@gamexperience.com</p>
+    <div class="social">
+      <a href="#">Twitter</a> | <a href="#">Instagram</a> | <a href="#">YouTube</a>
+    </div>
+  </footer>
+
+  <!-- SCRIPT PARA EL SLIDER -->
+  <script>
+    const precioRange = document.getElementById("precioRange");
+    const precioValor = document.getElementById("precioValor");
+
+    precioRange.addEventListener("input", () => {
+      precioValor.textContent = precioRange.value + "€";
+    });
+  </script>
+
+</body>
+
+</html>

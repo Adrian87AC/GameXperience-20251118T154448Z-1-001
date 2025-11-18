@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<!-- Autor: Marco Antonio Ochavo Fernández -->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameXperience Store</title>
+  <link rel="stylesheet" href="css/producto.css">
+  <link rel="icon" href="img/logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- CABECERA -->
+  <header>
+    <div class="logo">
+      <img src="img/logo.jpg" alt="Logo GameXperience">
+      <h1>GameXperience</h1>
+    </div>
+
+    <nav class="main-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#buscador">Buscador</a>
+      <a href="#" id="openAuth">Registro / Login</a>
+      <a href="#" id="cartBtn">Carrito 🛒</a>
+    </nav>
+
+  </header>
+
+  <main id="mainContent">
+    <!-- INICIO -->
+    <section id="inicio" class="bloque">
+      <!-- OFERTAS -->
+      <section class="producto">
+        <h2>🔥 Battlefield</h2>
+        <div class="grid-juegos" id="gameGrid">
+          <article data-name="Battlefield 6">
+            <img src="https://royalcdkeys.com/cdn/shop/files/Battlefield_6.webp?v=1754586074" alt="Battlefield 6">
+            <p>Battlefield 6 — <span>39,99€</span></p>
+            <button class="addCartBtn">Añadir al carrito</button>
+          </article>
+        </div>
+      </section>
+
+    </section>
+
+  <!-- MODAL CARRITO -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <h2>🛒 Tu carrito</h2>
+      <ul id="cartList"></ul>
+      <button id="closeCart">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- MODAL LOGIN / REGISTRO -->
+  <div id="authModal" class="modal">
+    <div class="modal-content auth">
+      <h2>👤 Acceso de usuario</h2>
+      <form class="auth-form">
+        <label>Email</label>
+        <input type="email" placeholder="tuemail@ejemplo.com">
+        <label>Contraseña</label>
+        <input type="password" placeholder="********">
+        <button type="button">Iniciar sesión</button>
+      </form>
+      <p class="nota-registro">¿Aún no tienes cuenta? En la versión real de la tienda se podría habilitar aquí el registro.</p>
+      <button id="closeAuth">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 GameXperience Store — Todos los derechos reservados.</p>
+    <p>Contacto: soporte@gamexperience.com</p>
+    <div class="social">
+      <a href="#">Twitter</a> | <a href="#">Instagram</a> | <a href="#">YouTube</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
